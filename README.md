@@ -1,4 +1,4 @@
-# Microsoft Advertising Market Sciences – Demand Health + Incrementality POC (Synthetic)
+# Advertising Market Sciences – Demand Health + Incrementality POC (Synthetic)
 
 This project is a hiring-manager-friendly demonstration of:
 - Demand health metric design
